@@ -266,7 +266,7 @@ ros2 launch ego_planner swarm_large.launch.py    # 大规模多机
 
 仓库本体只放源码（克隆轻量、可复现）。演示视频与完整原始工作区打包放在 **Releases** 页面：
 
-- `重定位效果.mp4`：重定位效果演示
+- `relocalization-demo.mp4`（源文件名 `重定位效果.mp4`）：重定位效果演示
 - `projects-source.tar.gz`：原始 `ros2_ws` 完整打包（含编译产物，约 233 MB）
 
 ---
