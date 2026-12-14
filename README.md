@@ -189,7 +189,7 @@ imu_topic:  "/imu/data"
 
 ```bash
 ros2 launch fast_lio_localization localization.launch.py \
-  map:=$HOME/ros2_ws/src/../../maps/maps/room_map.pcd \
+  map:=$HOME/gpufree-data/maps/maps/room_map.pcd \
   use_sim_time:=true
 ```
 
